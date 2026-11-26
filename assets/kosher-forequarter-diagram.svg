@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="cowTitle cowDesc" class="cow-svg">
   <title id="cowTitle">Kosher beef cut diagram — forequarter primals</title>
   <desc id="cowDesc">Original illustration of a steer facing left. Forequarter primals (head, chuck, rib, brisket, plate, shank) are highlighted; the hindquarter is greyed out and not offered.</desc>
+  <style>
+    .primal polygon{fill:#22326e}
+    .primal[data-primal=head] polygon{fill:#1d2b60}
+    .primal[data-primal=rib] polygon{fill:#2c4190}
+    .primal[data-primal=brisket] polygon{fill:#34489a}
+    .primal[data-primal=plate] polygon{fill:#3d55ad}
+    .primal[data-primal=shank] polygon{fill:#4a62b4}
+  </style>
   <defs>
     <clipPath id="cowClip">
       <path id="cowBody" d="M252 196 C268 186 292 186 318 198 C340 208 362 220 392 224 C470 214 560 212 650 214 C720 215 790 214 842 222 C884 229 910 250 918 284 C926 320 922 362 912 398 C904 428 892 446 884 462 L880 566 C880 574 874 578 866 578 L846 578 C838 578 834 572 836 564 L840 482 C830 462 816 448 798 440 C780 436 760 438 744 446 L738 566 C738 574 732 578 724 578 L704 578 C696 578 692 572 694 564 L700 452 C640 462 560 462 500 452 L484 450 L476 566 C476 574 470 578 462 578 L442 578 C434 578 430 572 432 564 L432 470 L404 470 L398 566 C398 574 392 578 384 578 L364 578 C356 578 352 572 354 564 L350 450 C336 424 326 398 316 376 C306 360 292 352 276 354 C262 356 248 362 236 366 C212 374 186 374 166 362 C150 352 144 334 152 318 C162 300 178 286 192 268 C206 248 222 214 252 196 Z"/>

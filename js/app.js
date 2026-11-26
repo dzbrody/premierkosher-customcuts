@@ -28,12 +28,12 @@
       <path d="M8 18c10-10 30-12 50-8v38H18C10 48 6 38 6 30z" fill="${full ? "#bd9b60" : "#bd9b60"}"/>
       <path d="M62 10c20-4 40-2 50 8l2 12c0 8-4 18-12 18H62z" fill="${full ? "#bd9b60" : "none"}" stroke="#bd9b60" stroke-width="3" stroke-dasharray="${full ? "0" : "5 4"}"/>
     </svg>`;
-  const incl = "Your choice of rib steaks &amp; roasts, chuck roasts, brisket, short ribs &amp; flanken, stew / cholent meat, ground beef, plus marrow &amp; soup bones.";
+  const incl = "Pasture-raised, grass-fed US Black Angus from family farms, certified kosher. Your choice of rib steaks &amp; roasts, chuck roasts, brisket, short ribs &amp; flanken, stew / cholent meat, ground beef, plus marrow &amp; soup bones.";
   $("#pkgGrid").innerHTML = Object.entries(C.packages).map(([key, p]) => {
     const full = key === "fullFront";
     const takeLo = Math.round(p.hangingLbLow * p.takeHomePct / 100), takeHi = Math.round(p.hangingLbHigh * p.takeHomePct / 100);
     return `<article class="pkg ${full ? "featured" : ""}">
-      <div class="pkg-media"><img src="${p.image}" alt="${p.name} — custom-cut kosher beef packages" loading="lazy">
+      <div class="pkg-media"><img src="${p.image}" alt="${p.name} — custom-cut US Black Angus kosher beef packages" loading="lazy">
         <span class="pkg-badge ${full ? "gold" : ""}">${full ? "Best value" : "Perfect starter"}</span>
         <div class="pkg-mini" title="${full ? "Both forequarters" : "One forequarter"}">${miniSVG(full)}</div></div>
       <div class="pkg-body">
@@ -48,7 +48,8 @@
           <li><span>Cutting</span><span>Fully custom</span></li>
         </ul>
         <p class="pkg-incl">${incl}</p>
-        <a class="btn ${full ? "btn-gold" : "btn-outline-navy"} js-choose" data-pkg="${key}" href="#cutsheet">Reserve a ${p.name}</a>
+        <div class="pkg-btns"><a class="btn ${full ? "btn-gold" : "btn-outline-navy"} js-choose" data-pkg="${key}" href="#cutsheet">Reserve a ${p.name}</a>
+        <a class="pkg-details" href="${p.page}">View ${p.name} details &amp; terms →</a></div>
       </div></article>`;
   }).join("");
   $("#pkgFine").textContent = "Price ranges are estimates; your final price is based on the actual hanging weight of your front. Remaining balance is due " + C.ordering.balanceDue + ".";
@@ -85,6 +86,12 @@
       ${p.cuts.map(c => `<label><input type="checkbox" name="cut" value="${c.id}" data-primal="${p.id}"><span>${c.name}<small>${c.note}</small></span></label>`).join("")}
     </div>`).join("");
   const form = $("#cutSheet");
+  // preselect package / freezer from product pages: index.html?pkg=halfFront&freezer=1#cutsheet
+  const qs = new URLSearchParams(location.search);
+  if (qs.get("pkg") && C.packages[qs.get("pkg")]) $(`input[name=package][value=${qs.get("pkg")}]`).checked = true;
+  if (qs.get("freezer") === "1") form.elements.freezer.checked = true;
+  if (qs.get("delivery")) { const o = [...form.elements.delivery.options].find(o => o.value === qs.get("delivery")); if (o) o.selected = true; }
+  if (qs.get("contact")) { const o = [...form.elements.contactMethod.options].find(o => o.value === qs.get("contact")); if (o) o.selected = true; }
   const count = () => { const n = $$('input[name=cut]:checked').length; $("#sheetCount").textContent = `${n} cut${n === 1 ? "" : "s"} selected`; };
   form.addEventListener("change", count);
   const selectPrimal = id => { const boxes = $$(`input[name=cut][data-primal="${id}"]`); const all = boxes.every(b => b.checked); boxes.forEach(b => b.checked = !all); count(); };

@@ -18,7 +18,7 @@ window.PK_CONFIG = {
   packages: {
     halfFront: {
       name: "1/2 Front",
-      tagline: "One kosher forequarter, custom cut",
+      tagline: "One US Black Angus forequarter, custom cut",
       // 5S PLACEHOLDER — 5S "Quarter Cow": "$1,700 to $2,000", "$9.50/lb hanging incl. cut & wrap", "$800 deposit"
       priceLow: 1700,
       priceHigh: 2000,
@@ -29,11 +29,12 @@ window.PK_CONFIG = {
       hangingLbHigh: 210,
       takeHomePct: 60,                  // 5S PLACEHOLDER — "roughly 60% of hanging weight"
       freezer: "7 cu ft",               // 5S PLACEHOLDER — 5S quarter freezer size
-      image: "assets/img/package-half-front.jpg"
+      image: "assets/img/package-half-front.jpg",
+      page: "half-front.html"
     },
     fullFront: {
       name: "Full Front",
-      tagline: "Both kosher forequarters, custom cut",
+      tagline: "Both US Black Angus forequarters, custom cut",
       // 5S PLACEHOLDER — 5S "Half Cow": "$3,000 to $3,600", "$9.50/lb hanging incl. cut & wrap", "$1,500 deposit"
       priceLow: 3000,
       priceHigh: 3600,
@@ -43,7 +44,8 @@ window.PK_CONFIG = {
       hangingLbHigh: 380,
       takeHomePct: 60,                  // 5S PLACEHOLDER
       freezer: "10–12 cu ft",           // 5S PLACEHOLDER — 5S half-cow freezer size
-      image: "assets/img/package-full-front.jpg"
+      image: "assets/img/package-full-front.jpg",
+      page: "full-front.html"
     }
   },
 
