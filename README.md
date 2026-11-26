@@ -10,6 +10,8 @@ badge row (original inline SVG icons), the "US Black Angus, raised right" sourci
 Our Advantage, the Premier promise, FAQ ("Where does the beef come from?", "Is the beef grass-fed?") and footer.
 No 5S sourcing claims (local Alberta farm, regenerative, hormone-free, non-GMO, 21-day aging) are used.
 
+**Live demo:** https://dzbrody.github.io/premierkosher-customcuts/ (GitHub Pages, served from `main` / root; `.nojekyll` keeps assets as-is)
+
 Open `index.html` in any browser — plain HTML/CSS/JS, no build step, no backend.
 
 Pages:
