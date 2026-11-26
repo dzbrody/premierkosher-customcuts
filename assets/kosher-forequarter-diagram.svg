@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="cowTitle cowDesc" class="cow-svg">
+  <title id="cowTitle">Kosher beef cut diagram — forequarter primals</title>
+  <desc id="cowDesc">Original illustration of a steer facing left. Forequarter primals (head, chuck, rib, brisket, plate, shank) are highlighted; the hindquarter is greyed out and not offered.</desc>
+  <defs>
+    <clipPath id="cowClip">
+      <path id="cowBody" d="M252 196 C268 186 292 186 318 198 C340 208 362 220 392 224 C470 214 560 212 650 214 C720 215 790 214 842 222 C884 229 910 250 918 284 C926 320 922 362 912 398 C904 428 892 446 884 462 L880 566 C880 574 874 578 866 578 L846 578 C838 578 834 572 836 564 L840 482 C830 462 816 448 798 440 C780 436 760 438 744 446 L738 566 C738 574 732 578 724 578 L704 578 C696 578 692 572 694 564 L700 452 C640 462 560 462 500 452 L484 450 L476 566 C476 574 470 578 462 578 L442 578 C434 578 430 572 432 564 L432 470 L404 470 L398 566 C398 574 392 578 384 578 L364 578 C356 578 352 572 354 564 L350 450 C336 424 326 398 316 376 C306 360 292 352 276 354 C262 356 248 362 236 366 C212 374 186 374 166 362 C150 352 144 334 152 318 C162 300 178 286 192 268 C206 248 222 214 252 196 Z"/>
+    </clipPath>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#d9d9d4"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#c4c4be" stroke-width="4"/>
+    </pattern>
+    <filter id="cowShadow" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0f1a40" flood-opacity=".25"/>
+    </filter>
+  </defs>
+
+  <!-- section headers -->
+  <g font-family="Fraunces, Georgia, serif" font-weight="700" letter-spacing="2">
+    <text x="420" y="70" text-anchor="middle" fill="#22326e" font-size="26">FOREQUARTER</text>
+    <text x="420" y="98" text-anchor="middle" fill="#bd9b60" font-size="15" font-family="Inter, Arial, sans-serif" letter-spacing="3">KOSHER · AVAILABLE TO ORDER</text>
+    <text x="800" y="70" text-anchor="middle" fill="#9a9a94" font-size="26">HINDQUARTER</text>
+    <text x="800" y="98" text-anchor="middle" fill="#9a9a94" font-size="15" font-family="Inter, Arial, sans-serif" letter-spacing="3">NOT OFFERED</text>
+  </g>
+
+  <!-- horn + ear (outside clip) -->
+  <path d="M268 196 C262 172 266 150 282 138 C280 156 284 176 292 192 Z" fill="#e8dcc4" stroke="#bd9b60" stroke-width="2"/>
+  <path d="M296 204 C318 186 344 182 360 188 C348 204 326 214 304 214 Z" fill="#1d2b60"/>
+  <!-- tail -->
+  <path d="M912 262 C944 300 948 380 936 448 C932 470 938 486 946 498" fill="none" stroke="#bdbdb6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M946 494 C958 508 954 528 940 532 C934 520 934 506 946 494 Z" fill="#bdbdb6"/>
+
+  <g filter="url(#cowShadow)">
+    <g clip-path="url(#cowClip)">
+      <!-- Hindquarter (not offered) -->
+      <g class="primal primal--off" data-primal="hind" tabindex="-1">
+        <rect x="660" y="150" width="320" height="460" fill="url(#hatch)"/>
+      </g>
+      <!-- Forequarter primals -->
+      <g class="primal" data-primal="head" tabindex="0" role="button" aria-label="Head and offal">
+        <polygon points="120,150 322,150 312,240 290,354 230,420 120,420" />
+      </g>
+      <g class="primal" data-primal="chuck" tabindex="0" role="button" aria-label="Chuck (shoulder)">
+        <polygon points="322,150 530,150 530,330 340,338 296,352 290,354 312,240" />
+      </g>
+      <g class="primal" data-primal="rib" tabindex="0" role="button" aria-label="Rib">
+        <polygon points="530,150 660,150 660,330 530,330" />
+      </g>
+      <g class="primal" data-primal="brisket" tabindex="0" role="button" aria-label="Brisket">
+        <polygon points="200,460 290,354 296,352 340,338 470,334 476,452 490,466 300,466" />
+      </g>
+      <g class="primal" data-primal="plate" tabindex="0" role="button" aria-label="Plate">
+        <polygon points="470,334 530,330 660,330 660,480 476,480 476,452" />
+      </g>
+      <g class="primal" data-primal="shank" tabindex="0" role="button" aria-label="Foreshank">
+        <polygon points="300,466 490,466 500,620 300,620" />
+      </g>
+    </g>
+    <!-- outline -->
+    <use href="#cowBody" fill="none" stroke="#1d2b60" stroke-width="3"/>
+  </g>
+
+  <circle cx="236" cy="246" r="6" fill="#fff" pointer-events="none"/><circle cx="237" cy="246" r="3" fill="#0f1a40" pointer-events="none"/>
+  <!-- seam lines (decorative, drawn over regions) -->
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" pointer-events="none" opacity=".9">
+    <path d="M318 200 L312 240 L290 354"/>
+    <path d="M530 216 L530 330"/>
+    <path d="M296 352 L340 338 L660 330"/>
+    <path d="M470 334 L476 452"/>
+    <path d="M352 466 L486 466"/>
+  </g>
+  <!-- 13th-rib divider -->
+  <g pointer-events="none">
+    <line x1="660" y1="120" x2="660" y2="590" stroke="#bd9b60" stroke-width="3" stroke-dasharray="10 8"/>
+    <rect x="606" y="584" width="108" height="26" rx="13" fill="#bd9b60"/>
+    <text x="660" y="602" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#fff" letter-spacing="1">13TH RIB</text>
+  </g>
+
+  <!-- labels -->
+  <g class="cow-labels" font-family="Fraunces, Georgia, serif" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">
+    <text x="215" y="300" font-size="24" transform="rotate(-38 215 300)">HEAD</text>
+    <text x="425" y="285" font-size="34">CHUCK</text>
+    <text x="595" y="285" font-size="34">RIB</text>
+    <text x="382" y="412" font-size="26">BRISKET</text>
+    <text x="568" y="412" font-size="26">PLATE</text>
+    <text x="377" y="528" font-size="17" transform="rotate(-90 377 528)">SHANK</text>
+    <text x="459" y="528" font-size="17" transform="rotate(-90 459 528)">SHANK</text>
+    <text x="800" y="340" font-size="26" fill="#8f8f89">NOT</text>
+    <text x="800" y="372" font-size="26" fill="#8f8f89">OFFERED</text>
+  </g>
+</svg>

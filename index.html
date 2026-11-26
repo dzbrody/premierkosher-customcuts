@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom Cut Kosher Beef Fronts | Premier Kosher</title>
+  <meta name="description" content="Fill your freezer with custom-cut, certified kosher beef forequarters from Premier Kosher. Choose a 1/2 Front or Full Front and build your own cut sheet.">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- premierkosher.com uses Larken (Adobe Fonts) + Inter. Fraunces is a free stand-in for Larken. -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Concept ribbon: toggled by PK_CONFIG.showPlaceholderNotice -->
+  <div class="concept-ribbon" id="conceptRibbon" hidden>
+    <strong>Concept preview</strong> — pricing shown is placeholder only and will be updated by Premier Kosher.
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://premierkosher.com/" aria-label="Premier Kosher home">
+        <img src="assets/brand/logo.svg" alt="Premier Kosher" width="120" height="83">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#packages">Packages</a>
+        <a href="#cuts">The Cuts</a>
+        <a href="#how">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#cutsheet" class="btn btn-gold btn-sm">Build Your Cut Sheet</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img class="hero-bg" src="assets/img/hero-forequarter.jpg" alt="" aria-hidden="true">
+    <div class="hero-shade"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Premier Kosher · Custom Cut Program</p>
+      <h1>Fill your freezer.<br><span>Kosher as it should be.</span></h1>
+      <p class="lead">Order a custom-cut kosher beef forequarter — rib, chuck, brisket, plate and shank — cut, portioned and packaged to your family’s preferences.</p>
+      <div class="hero-ctas">
+        <a href="#packages" class="btn btn-gold">See the Packages</a>
+        <a href="#cutsheet" class="btn btn-ghost">Build Your Cut Sheet</a>
+      </div>
+      <ul class="hero-badges">
+        <li><img src="assets/brand/star.svg" alt="" aria-hidden="true"> Certified Kosher</li>
+        <li><img src="assets/brand/star.svg" alt="" aria-hidden="true"> Farm-Raised Quality</li>
+        <li><img src="assets/brand/star.svg" alt="" aria-hidden="true"> Custom Cut &amp; Labelled</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SUPPORT STRIP -->
+  <section class="strip">
+    <div class="wrap strip-inner">
+      <p><strong>Never ordered in bulk before?</strong> No worries — we’ll guide you every step of the way.</p>
+      <a class="btn btn-outline-navy btn-sm js-phone-link" href="#">Call Sales</a>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section intro">
+    <img class="texture texture-right" src="assets/brand/texture-right-colour.svg" alt="" aria-hidden="true">
+    <div class="wrap narrow center">
+      <img class="crown" src="assets/brand/logo-icon-gold.svg" alt="" aria-hidden="true">
+      <p class="eyebrow gold">Bulk Ordering, The Kosher Way</p>
+      <h2>A great deal, any way you slice it</h2>
+      <p>Keeping kosher doesn’t mean you should have to sacrifice taste, quality or value. Order a whole forequarter of premium kosher beef and personalize every cut to fit your cooking style — then stock your freezer for months of Shabbos roasts, weeknight steaks and Yom Tov briskets.</p>
+      <ul class="tick-grid">
+        <li><span class="tick"></span><div><strong>Steaks cut to your thickness</strong><br>Ribeye, rib steak, chuck eye and London broil — exactly how you like them.</div></li>
+        <li><span class="tick"></span><div><strong>Roasts portioned for your family</strong><br>From a cozy Shabbos dinner to a full Yom Tov table.</div></li>
+        <li><span class="tick"></span><div><strong>Individually labelled packaging</strong><br>Vacuum-sealed and clearly labelled for an organized freezer.</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="section packages" id="packages">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow gold">Choose Your Package</p>
+        <h2>Kosher beef fronts, custom cut</h2>
+        <p class="muted">Kosher beef comes from the forequarter only. Choose half or a full front — both are filled with your favourite custom cuts.</p>
+      </div>
+      <div class="pkg-grid" id="pkgGrid"><!-- rendered from js/config.js --></div>
+      <p class="fine center" id="pkgFine"></p>
+    </div>
+  </section>
+
+  <!-- ADVANTAGE -->
+  <section class="section advantage">
+    <div class="wrap">
+      <div class="section-head center light">
+        <p class="eyebrow gold">Our Advantage</p>
+        <h2>Why order a front?</h2>
+      </div>
+      <div class="adv-grid">
+        <article class="adv">
+          <div class="adv-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 40h32M12 40V22m8 18V14m8 26V18m8 22V10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></div>
+          <h3>Yields</h3>
+          <p>Your take-home weight is roughly <span data-cfg="takeHomePct"></span>% of the hanging weight, with some variation from animal to animal. We’ll give you an estimate up front.</p>
+        </article>
+        <article class="adv">
+          <div class="adv-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="3"/><path d="M24 14v20M29 18c-1.5-1.5-3-2-5-2-3 0-5 1.6-5 4s2.2 3.3 5 4 5 1.7 5 4.2-2.2 4-5 4c-2.3 0-4-.7-5.5-2.2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+          <h3>Bulk Value</h3>
+          <p>Buying a forequarter at one per-pound price — cut &amp; wrap included — costs less than buying the same premium kosher cuts one package at a time.</p>
+        </article>
+        <article class="adv">
+          <div class="adv-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="12" width="32" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 20h12M14 26h8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></div>
+          <h3>Custom Portion &amp; Packaging</h3>
+          <p>Every cut is vacuum-packed and labelled — an appealing presentation that takes the guesswork out of portioning and meal planning.</p>
+        </article>
+        <article class="adv">
+          <div class="adv-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 6l5 10 11 1.6-8 7.8 1.9 11L24 31.2 14.1 36.4 16 25.4 8 17.6 19 16z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></div>
+          <h3>Serve with Certainty</h3>
+          <p>With strict oversight from multiple kosher certifying agencies, we uphold the highest standards so you can prepare every meal with confidence.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUT DIAGRAM -->
+  <section class="section cuts" id="cuts">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow gold">Know Your Cuts</p>
+        <h2>Every kosher cut in the front</h2>
+        <p class="muted">Tap a primal on the diagram to see the cuts you can choose from.</p>
+      </div>
+      <div class="diagram-layout">
+        <figure class="diagram">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="cowTitle cowDesc" class="cow-svg">
+  <title id="cowTitle">Kosher beef cut diagram — forequarter primals</title>
+  <desc id="cowDesc">Original illustration of a steer facing left. Forequarter primals (head, chuck, rib, brisket, plate, shank) are highlighted; the hindquarter is greyed out and not offered.</desc>
+  <defs>
+    <clipPath id="cowClip">
+      <path id="cowBody" d="M252 196 C268 186 292 186 318 198 C340 208 362 220 392 224 C470 214 560 212 650 214 C720 215 790 214 842 222 C884 229 910 250 918 284 C926 320 922 362 912 398 C904 428 892 446 884 462 L880 566 C880 574 874 578 866 578 L846 578 C838 578 834 572 836 564 L840 482 C830 462 816 448 798 440 C780 436 760 438 744 446 L738 566 C738 574 732 578 724 578 L704 578 C696 578 692 572 694 564 L700 452 C640 462 560 462 500 452 L484 450 L476 566 C476 574 470 578 462 578 L442 578 C434 578 430 572 432 564 L432 470 L404 470 L398 566 C398 574 392 578 384 578 L364 578 C356 578 352 572 354 564 L350 450 C336 424 326 398 316 376 C306 360 292 352 276 354 C262 356 248 362 236 366 C212 374 186 374 166 362 C150 352 144 334 152 318 C162 300 178 286 192 268 C206 248 222 214 252 196 Z"/>
+    </clipPath>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#d9d9d4"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#c4c4be" stroke-width="4"/>
+    </pattern>
+    <filter id="cowShadow" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0f1a40" flood-opacity=".25"/>
+    </filter>
+  </defs>
+
+  <!-- section headers -->
+  <g font-family="Fraunces, Georgia, serif" font-weight="700" letter-spacing="2">
+    <text x="420" y="70" text-anchor="middle" fill="#22326e" font-size="26">FOREQUARTER</text>
+    <text x="420" y="98" text-anchor="middle" fill="#bd9b60" font-size="15" font-family="Inter, Arial, sans-serif" letter-spacing="3">KOSHER · AVAILABLE TO ORDER</text>
+    <text x="800" y="70" text-anchor="middle" fill="#9a9a94" font-size="26">HINDQUARTER</text>
+    <text x="800" y="98" text-anchor="middle" fill="#9a9a94" font-size="15" font-family="Inter, Arial, sans-serif" letter-spacing="3">NOT OFFERED</text>
+  </g>
+
+  <!-- horn + ear (outside clip) -->
+  <path d="M268 196 C262 172 266 150 282 138 C280 156 284 176 292 192 Z" fill="#e8dcc4" stroke="#bd9b60" stroke-width="2"/>
+  <path d="M296 204 C318 186 344 182 360 188 C348 204 326 214 304 214 Z" fill="#1d2b60"/>
+  <!-- tail -->
+  <path d="M912 262 C944 300 948 380 936 448 C932 470 938 486 946 498" fill="none" stroke="#bdbdb6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M946 494 C958 508 954 528 940 532 C934 520 934 506 946 494 Z" fill="#bdbdb6"/>
+
+  <g filter="url(#cowShadow)">
+    <g clip-path="url(#cowClip)">
+      <!-- Hindquarter (not offered) -->
+      <g class="primal primal--off" data-primal="hind" tabindex="-1">
+        <rect x="660" y="150" width="320" height="460" fill="url(#hatch)"/>
+      </g>
+      <!-- Forequarter primals -->
+      <g class="primal" data-primal="head" tabindex="0" role="button" aria-label="Head and offal">
+        <polygon points="120,150 322,150 312,240 290,354 230,420 120,420" />
+      </g>
+      <g class="primal" data-primal="chuck" tabindex="0" role="button" aria-label="Chuck (shoulder)">
+        <polygon points="322,150 530,150 530,330 340,338 296,352 290,354 312,240" />
+      </g>
+      <g class="primal" data-primal="rib" tabindex="0" role="button" aria-label="Rib">
+        <polygon points="530,150 660,150 660,330 530,330" />
+      </g>
+      <g class="primal" data-primal="brisket" tabindex="0" role="button" aria-label="Brisket">
+        <polygon points="200,460 290,354 296,352 340,338 470,334 476,452 490,466 300,466" />
+      </g>
+      <g class="primal" data-primal="plate" tabindex="0" role="button" aria-label="Plate">
+        <polygon points="470,334 530,330 660,330 660,480 476,480 476,452" />
+      </g>
+      <g class="primal" data-primal="shank" tabindex="0" role="button" aria-label="Foreshank">
+        <polygon points="300,466 490,466 500,620 300,620" />
+      </g>
+    </g>
+    <!-- outline -->
+    <use href="#cowBody" fill="none" stroke="#1d2b60" stroke-width="3"/>
+  </g>
+
+  <circle cx="236" cy="246" r="6" fill="#fff" pointer-events="none"/><circle cx="237" cy="246" r="3" fill="#0f1a40" pointer-events="none"/>
+  <!-- seam lines (decorative, drawn over regions) -->
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" pointer-events="none" opacity=".9">
+    <path d="M318 200 L312 240 L290 354"/>
+    <path d="M530 216 L530 330"/>
+    <path d="M296 352 L340 338 L660 330"/>
+    <path d="M470 334 L476 452"/>
+    <path d="M352 466 L486 466"/>
+  </g>
+  <!-- 13th-rib divider -->
+  <g pointer-events="none">
+    <line x1="660" y1="120" x2="660" y2="590" stroke="#bd9b60" stroke-width="3" stroke-dasharray="10 8"/>
+    <rect x="606" y="584" width="108" height="26" rx="13" fill="#bd9b60"/>
+    <text x="660" y="602" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#fff" letter-spacing="1">13TH RIB</text>
+  </g>
+
+  <!-- labels -->
+  <g class="cow-labels" font-family="Fraunces, Georgia, serif" font-weight="700" fill="#fff" text-anchor="middle" pointer-events="none">
+    <text x="215" y="300" font-size="24" transform="rotate(-38 215 300)">HEAD</text>
+    <text x="425" y="285" font-size="34">CHUCK</text>
+    <text x="595" y="285" font-size="34">RIB</text>
+    <text x="382" y="412" font-size="26">BRISKET</text>
+    <text x="568" y="412" font-size="26">PLATE</text>
+    <text x="377" y="528" font-size="17" transform="rotate(-90 377 528)">SHANK</text>
+    <text x="459" y="528" font-size="17" transform="rotate(-90 459 528)">SHANK</text>
+    <text x="800" y="340" font-size="26" fill="#8f8f89">NOT</text>
+    <text x="800" y="372" font-size="26" fill="#8f8f89">OFFERED</text>
+  </g>
+</svg>
+
+          <figcaption>Original illustration. Forequarter primals are available to order; the hindquarter (beyond the 13th rib) is not offered.</figcaption>
+        </figure>
+        <aside class="primal-panel" id="primalPanel" aria-live="polite"></aside>
+      </div>
+      <div class="primal-chips" id="primalChips" role="tablist" aria-label="Forequarter primals"></div>
+
+      <div class="why-front">
+        <div>
+          <p class="eyebrow gold">Why fronts only?</p>
+          <h3>Kosher as it should be</h3>
+          <p>The hindquarter — beyond the 13th rib — requires <em>nikkur</em>: the painstaking removal of the <em>gid hanasheh</em> (sciatic nerve) and forbidden <em>cheilev</em> fats. Because of the difficulty and cost involved, it is the custom in most communities not to process the hindquarter for kosher. That’s why every cut in this program comes from the front — the source of the rib, chuck, brisket and plate cuts kosher kitchens love.</p>
+        </div>
+        <ul class="not-offered">
+          <li>Short loin</li><li>Sirloin</li><li>Tenderloin</li><li>Flank</li><li>Round</li>
+          <li class="label">Hindquarter cuts — not offered</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section how" id="how">
+    <img class="texture texture-left" src="assets/brand/texture-left-colour.svg" alt="" aria-hidden="true">
+    <div class="wrap">
+      <div class="section-head center light">
+        <p class="eyebrow gold">Bulk Ordering Process</p>
+        <h2>Five simple steps</h2>
+      </div>
+      <ol class="steps">
+        <li><span class="step-n">1</span><h3>Reach out</h3><p>Send us your cut sheet below, email or call us anytime at <a class="js-phone-link js-phone-text" href="#"></a> to place an order or for more information.</p></li>
+        <li><span class="step-n">2</span><h3>Get your estimate</h3><p>We’ll get back to you with a cost estimate for the package of your choice, plus recommendations for portioning, storing and cooking.</p></li>
+        <li><span class="step-n">3</span><h3>Make a deposit</h3><p>Secure your order with a deposit. We accept <span data-cfg="paymentMethods"></span>. Then we’ll finalize your cutting instructions together.</p></li>
+        <li><span class="step-n">4</span><h3>We cut to order</h3><p>Your front is processed under kosher supervision to your cutting, portioning and packaging specifications. Expect it ready about <span data-cfg="leadTime"></span> after your order.</p></li>
+        <li><span class="step-n">5</span><h3>Pickup or delivery</h3><p>We’ll call when it’s ready. Choose pickup or delivery — the remaining balance is due <span data-cfg="balanceDue"></span>.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CUT SHEET -->
+  <section class="section cutsheet" id="cutsheet">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow gold">Custom Cut Sheet</p>
+        <h2>Build your order</h2>
+        <p class="muted">Choose your package, tick the cuts you want and tell us how to cut them. No payment is taken here — we’ll follow up with your estimate.</p>
+      </div>
+      <form class="sheet" id="cutSheet" novalidate>
+        <fieldset class="sheet-block">
+          <legend><span class="num">1</span> Package</legend>
+          <div class="pkg-radios" id="pkgRadios"></div>
+        </fieldset>
+
+        <fieldset class="sheet-block">
+          <legend><span class="num">2</span> Cuts &amp; preferences</legend>
+          <div class="sheet-prefs">
+            <label>Steak thickness <select name="steakThickness" data-opts="steakThickness"></select></label>
+            <label>Steaks per pack <select name="steaksPerPack" data-opts="steaksPerPack"></select></label>
+            <label>Roast size <select name="roastSize" data-opts="roastSize"></select></label>
+            <label>Stew / cholent cut <select name="stewCube" data-opts="stewCube"></select></label>
+          </div>
+          <div class="sheet-primals" id="sheetPrimals"></div>
+          <div class="sheet-ground">
+            <h4>Trim &amp; ground beef</h4>
+            <p class="muted small">Any trim not used for your selected cuts becomes ground beef.</p>
+            <div class="sheet-prefs">
+              <label>Ground packaging <select name="groundPack" data-opts="groundPack"></select></label>
+              <label>Ground lean-ness <select name="groundLean" data-opts="groundLean"></select></label>
+              <label class="check"><input type="checkbox" name="keepFat"> Keep fat / suet</label>
+              <label class="check"><input type="checkbox" name="keepBones" checked> Keep extra bones</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="sheet-block">
+          <legend><span class="num">3</span> Pickup, delivery &amp; extras</legend>
+          <div class="sheet-prefs">
+            <label>Pickup / delivery area <select name="delivery" id="deliverySelect"></select></label>
+            <label>Preferred contact <select name="contactMethod"><option>Phone</option><option>Email</option><option>Text</option></select></label>
+            <label class="check"><input type="checkbox" name="freezer"> <span>Add a chest freezer <span class="muted small" id="freezerNote"></span></span></label>
+            <label>Needed by (optional) <input type="date" name="neededBy"></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="sheet-block">
+          <legend><span class="num">4</span> Your details</legend>
+          <div class="sheet-prefs">
+            <label>Name* <input type="text" name="name" required autocomplete="name"></label>
+            <label>Phone* <input type="tel" name="phone" required autocomplete="tel"></label>
+            <label>Email <input type="email" name="email" autocomplete="email"></label>
+            <label class="wide">Notes for the butcher <textarea name="notes" rows="3" placeholder="e.g. brisket for Pesach, extra flanken for cholent, tomahawk-style rib steaks…"></textarea></label>
+          </div>
+        </fieldset>
+
+        <div class="sheet-actions">
+          <div class="sheet-count" id="sheetCount">0 cuts selected</div>
+          <button type="submit" class="btn btn-gold">Review My Cut Sheet</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FREEZER + DELIVERY -->
+  <section class="section freezer">
+    <div class="wrap freezer-grid">
+      <div class="freezer-card">
+        <svg class="freezer-art" viewBox="0 0 220 160" aria-hidden="true">
+          <rect x="20" y="50" width="180" height="96" rx="10" fill="#fff" stroke="#22326e" stroke-width="4"/>
+          <rect x="14" y="34" width="192" height="24" rx="8" fill="#22326e"/>
+          <rect x="88" y="62" width="44" height="8" rx="4" fill="#bd9b60"/>
+          <g fill="#8bbee8" opacity=".9"><path d="M60 100l6-10 6 10-6 10z"/><path d="M110 110l6-10 6 10-6 10z"/><path d="M160 96l6-10 6 10-6 10z"/></g>
+          <rect x="34" y="146" width="20" height="8" rx="2" fill="#22326e"/><rect x="166" y="146" width="20" height="8" rx="2" fill="#22326e"/>
+        </svg>
+        <div>
+          <p class="eyebrow gold">Don’t have the freezer space?</p>
+          <h3>We can help with that too</h3>
+          <p>Add a brand-new chest freezer to any front order <span id="freezerOffer"></span>. A <span data-pkg="halfFront.freezer"></span> freezer fits a 1/2 Front; plan on <span data-pkg="fullFront.freezer"></span> for a Full Front.</p>
+        </div>
+      </div>
+      <div class="deliver-card">
+        <div class="dp">
+          <h3>Delivery</h3>
+          <p id="deliveryList"></p>
+          <p class="muted small">Delivery fees vary by location.</p>
+        </div>
+        <div class="dp">
+          <h3>Pickup</h3>
+          <p>Available at our plant, no charge.<br><span class="js-address"></span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMISE + CERTS -->
+  <section class="section promise">
+    <div class="wrap">
+      <div class="promise-grid">
+        <div>
+          <p class="eyebrow gold">Our Promise</p>
+          <h2>The Premier promise</h2>
+          <p>When it comes to kosher, we never compromise. We partner with trusted, local farms that raise animals right — for meat that’s naturally fresh, tender and full of flavour you can taste in every bite.</p>
+        </div>
+        <ul class="promise-list">
+          <li>Uncompromising Kashrut</li>
+          <li>Exceptional quality</li>
+          <li>Honest transparency</li>
+          <li>Respect for tradition</li>
+        </ul>
+      </div>
+      <div class="certs">
+        <p class="muted small center">Certifications and approvals as displayed on premierkosher.com</p>
+        <div class="cert-logos">
+          <img src="assets/brand/logo-kashruth-council-of-canada.svg" alt="Kashruth Council of Canada (COR)">
+          <img src="assets/brand/logo-orthodox-union.svg" alt="Orthodox Union (OU)">
+          <img src="assets/brand/logo-k-star.svg" alt="K-Star">
+          <img src="assets/brand/logo-canada-food-inspection-agency.svg" alt="Canada Food Inspection Agency">
+          <img src="assets/brand/logo-ontario-approved.svg" alt="Ontario Approved">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap narrow">
+      <div class="section-head center">
+        <p class="eyebrow gold">Questions</p>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>What’s the difference between a 1/2 Front and a Full Front?</summary><p>A <strong>1/2 Front</strong> is one forequarter — the front of one side of beef. A <strong>Full Front</strong> is both forequarters — the entire front of the animal. Both include cuts from the rib, chuck, brisket, plate and shank, custom cut to your sheet.</p></details>
+        <details><summary>Why don’t you offer sirloin, tenderloin or T-bone steaks?</summary><p>Those cuts come from the hindquarter. Kosher hindquarter requires <em>nikkur</em> (removal of the sciatic nerve and forbidden fats), and the custom in most communities is not to process it for kosher. Every cut we sell comes from the front.</p></details>
+        <details><summary>How is the price calculated?</summary><p>Fronts are priced per pound of hanging weight, including cut &amp; wrap. We’ll give you an estimate before you order, then confirm the final amount from the actual hanging weight of your front.</p></details>
+        <details><summary>How much meat will I take home?</summary><p>Approximately <span data-cfg="takeHomePct"></span>% of the hanging weight comes home as packaged product. The exact amount depends on the animal and your cutting choices (bone-in vs. boneless, how much goes to ground).</p></details>
+        <details><summary>How much freezer space do I need?</summary><p>Plan on about <span data-pkg="halfFront.freezer"></span> for a 1/2 Front and <span data-pkg="fullFront.freezer"></span> for a Full Front. Need a freezer? Add one to your order.</p></details>
+        <details><summary>Can I get tongue, cheeks or liver?</summary><p>Head &amp; offal cuts are available when certified. Liver must be kashered by broiling — we’ll let you know how it is supplied. Ask us when you place your order.</p></details>
+        <details><summary>When will my order be ready?</summary><p>Expect your order about <span data-cfg="leadTime"></span> after it’s placed. Ordering for Yom Tov? Tell us your date on the cut sheet and order early.</p></details>
+        <details><summary>Do you deliver?</summary><p>Yes — we serve the Greater Toronto Area, Hamilton, Niagara and beyond. Delivery fees vary by location, and pickup at our plant is always free.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <img src="assets/brand/logo.svg" alt="Premier Kosher" width="140" height="97">
+        <p class="foot-tag">Live your beliefs and love what you eat.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Plant Office: <a class="js-plant-phone" href="#"></a><br>Sales: <a class="js-phone-link js-phone-text" href="#"></a></p>
+        <p><a class="js-email-ca" href="#"></a><br><a class="js-email-us" href="#"></a></p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p class="js-address"></p>
+        <p><a href="https://premierkosher.com/">premierkosher.com</a></p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">© <span id="year"></span> Premier Kosher · Custom Cut Program concept</div>
+  </footer>
+
+  <!-- SUMMARY MODAL -->
+  <dialog class="summary" id="summaryDialog">
+    <form method="dialog" class="summary-inner">
+      <header><h3>Your cut sheet</h3><button class="x" value="close" aria-label="Close">×</button></header>
+      <pre id="summaryText"></pre>
+      <div class="summary-actions">
+        <button type="button" class="btn btn-outline-navy" id="copySummary">Copy</button>
+        <a class="btn btn-gold" id="emailSummary" href="#">Email to Premier Kosher</a>
+      </div>
+      <p class="muted small">This sends your cut sheet only — no payment is taken. We’ll follow up with your estimate.</p>
+    </form>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/cuts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
