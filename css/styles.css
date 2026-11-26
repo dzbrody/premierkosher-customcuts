@@ -323,3 +323,5 @@ input[type=checkbox]{accent-color:var(--navy);width:18px;height:18px}
 .cross .btn-outline-navy{color:#fff;border-color:#fff}
 @media (max-width:1024px){.product-grid,.pd-cols{grid-template-columns:1fr}.buybox{position:static}.incl-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.incl-grid{grid-template-columns:1fr}}
+.site-footer .loc strong{color:#fff;font-weight:600}
+.deliver-card strong{color:#fff;font-weight:600}

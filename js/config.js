@@ -62,17 +62,19 @@ window.PK_CONFIG = {
     balanceDue: "on pickup or delivery"
   },
 
-  // From premierkosher.com (footer). Cut-sheet "Send" opens an email to orderEmail.
+  // Phones/emails/head office from premierkosher.com (footer); meat plant address per Daniel Brody. Cut-sheet "Send" opens an email to orderEmail.
   contact: {
     orderEmail: "salescanada@premierkosher.com",
     salesPhone: "289.241.6869",
-    plantPhone: "905.957.5674",
+    plantPhone: "905.957.5674",          // shown as "Office" (premierkosher.com labels it "Plant Office")
     emailCanada: "salescanada@premierkosher.com",
     emailUSA: "salesusa@premierkosher.com",
-    address: "1607 Abingdon Road, Caistor Centre, ON L0R 1E0"
+    // Beef orders are cut and picked up at the meat plant.
+    meatPlant: { label: "Beef / Meat Plant", name: "Premier Kosher Inc.", address: "26 Milford Ave, North York, ON M6M 2V8" },
+    headOffice: { label: "Head Office & Chicken Plant", name: "Premier Kosher", address: "1607 Abingdon Road, Caistor Centre, ON L0R 1E0" }
   },
 
   // Delivery areas named on premierkosher.com ("GTA ... Hamilton, Niagara, Montreal").
   // Which ones this program will actually deliver to is a business decision — edit freely.
-  deliveryAreas: ["Greater Toronto Area", "Hamilton", "Niagara", "Montreal", "Plant pickup (Caistor Centre)"]
+  deliveryAreas: ["Greater Toronto Area", "Hamilton", "Niagara", "Montreal", "Pickup — North York meat plant"]
 };

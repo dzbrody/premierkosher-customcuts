@@ -25,7 +25,10 @@
   $$(".js-plant-phone").forEach(a => { a.href = "tel:+1" + C.contact.plantPhone.replace(/\D/g, ""); a.textContent = C.contact.plantPhone; });
   $$(".js-email-ca").forEach(a => { a.href = "mailto:" + C.contact.emailCanada; a.textContent = C.contact.emailCanada; });
   $$(".js-email-us").forEach(a => { a.href = "mailto:" + C.contact.emailUSA; a.textContent = C.contact.emailUSA; });
-  $$(".js-address").forEach(el => el.textContent = C.contact.address);
+  $$(".js-address-meat").forEach(el => el.textContent = C.contact.meatPlant.name + ", " + C.contact.meatPlant.address);
+  $$(".js-address-head").forEach(el => el.textContent = C.contact.headOffice.address);
+  $$(".js-label-meat").forEach(el => el.textContent = C.contact.meatPlant.label);
+  $$(".js-label-head").forEach(el => el.textContent = C.contact.headOffice.label);
   const y = $("#year"); if (y) y.textContent = new Date().getFullYear();
 
   // gallery

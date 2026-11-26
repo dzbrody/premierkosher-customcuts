@@ -22,10 +22,10 @@ price range + $/lb + deposit (from config), options (delivery, preferred contact
 "Reserve — Build My Cut Sheet" (opens `index.html?pkg=…#cutsheet` with the package/freezer/delivery preselected) and
 "Email to Order" (mailto), then About, Our Advantage, Custom Cutting Options, What to Expect, Premier Commitment,
 What's included (cut list by primal), approximate weights table, Ordering Process, **Terms & Policies**, and a
-cross-link to the other package. Terms tagged *"copied from 5S — owner review"* are adapted from the 5S product pages
-(deposit, payment, pricing/hanging weight, weight variance/yield, lead time, pickup/delivery, balance due, freezer);
-terms tagged *"draft — not on 5S page"* (cancellation & refunds, cut-sheet changes, kosher cuts & offal, food
-safety & storage) were written as suggested starting points — 5S doesn't publish these. All need owner review.
+cross-link to the other package. Terms appear on the page with no review tags. Notes for the owners:
+deposit, payment, pricing/hanging weight, weight variance/yield, lead time, pickup/delivery, balance due and freezer
+were adapted from the 5S product pages; cancellation & refunds, cut-sheet changes, kosher cuts & offal and food
+safety & storage are not on the 5S pages and were drafted as starting points. Review all of them before launch.
 The product pages are static files (generated once from a shared template, then committed); edit them directly.
 
 ## Packages
@@ -78,6 +78,11 @@ Forequarter cuts: **Rib** (ribeye steak, bone-in rib steak, bone-in rib roast, b
 **Brisket** (first cut, second cut/deckel, whole) · **Plate** (short ribs, flanken, spare ribs) ·
 **Foreshank** (foreshank, marrow bones, soup bones) · **Head & Offal, when certified** (cheeks, tongue, liver).
 No hindquarter cuts (sirloin, tenderloin, T-bone, striploin, round, flank) are offered.
+
+## Locations (shown in the footer of every page; set in `js/config.js` → `contact`)
+- **Beef / Meat Plant:** Premier Kosher Inc., 26 Milford Ave, North York, ON M6M 2V8. Beef pickup points here.
+- **Head Office & Chicken Plant:** 1607 Abingdon Road, Caistor Centre, ON L0R 1E0
+- Phones as listed on premierkosher.com: Office 905.957.5674 (the site calls it "Plant Office"), Sales 289.241.6869
 
 ## Branding (from premierkosher.com)
 - Logo `assets/brand/logo.svg`, crown icon, star, decorative textures, certification logos — downloaded from premierkosher.com
